@@ -1,0 +1,1 @@
+Distiller is open source under the MIT licence · [Website](https://nullfx.github.io/distiller/) · [Releases](https://github.com/nullfx/distiller/releases) · [Report a problem](https://github.com/nullfx/distiller/issues). Game names, icons and screenshots belong to their publishers.
