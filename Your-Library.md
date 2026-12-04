@@ -35,7 +35,7 @@ Right-click (or Control-click) a game:
 | **Play** | Starts it. |
 | **Record Performance…** | Starts the game ready to record its frame rate (below). |
 | **Choose Icon…** | Uses an image you choose as the game's icon. |
-| **Create Shortcut App…** | Makes a Mac app with the game's icon that starts it without opening Distiller: keep it in the Dock, Launchpad or Applications. The game also appears in macOS's Games app. |
+| **Create Shortcut App…** | Makes a Mac app with the game's icon that starts it without opening Distiller (see [Shortcut apps](#shortcut-apps)). |
 | **Use the Program's Icon** | Goes back to the icon read from the game's program. |
 | **Edit Recipe…** | Opens the [[recipe workshop|Recipe-Workshop]]: settings, the recipe file, the bottle, versions, restore points and rebuilding. |
 | **Submit to Community…** | Shares a recipe you made (needs a GitHub sign-in). See [[Sharing recipes|Sharing-Recipes]]. |
@@ -44,6 +44,25 @@ Right-click (or Control-click) a game:
 | **Show Bottle in Finder** | Opens the game's bottle folder. |
 | **Report How It Ran…** | Opens the report (below). |
 | **Remove from Library…** | Removes the game and moves its bottle to the Trash (and, if its bottle was rebuilt and you hadn't decided yet, the old bottle too). Anything the game saved inside its bottle goes with it. |
+
+## Shortcut apps
+
+A shortcut app starts a game the way a Mac app does: from the Dock, Launchpad, Spotlight or the Applications folder, without opening Distiller's window.
+
+**To make one**, right-click the game and choose **Create Shortcut App…**. Distiller suggests *Game*.app in your Applications folder (choose another folder if you like), makes it with the game's icon, and shows it in Finder. Drag it to the Dock to keep it there.
+
+**Opening it** starts the game the same way **Play** does, with the game's recipe and settings and your play time recorded. A Steam or Battle.net game starts through its launcher, starting the launcher first if it isn't running. If the game is already running, opening the shortcut does nothing more.
+
+Good to know:
+
+- **One icon in the Dock.** While the game starts, the shortcut has no Dock icon of its own; the game shows its own icon once its window opens. If you keep the shortcut in the Dock, that's the icon that lights up.
+- **macOS's Games app** lists the shortcut with your other games, and the Games menu shows the game while you play.
+- **If something stops the game from starting** (a drive that isn't connected, a missing Wine build, a game no longer in your library), the shortcut says why and offers **Open Distiller**.
+- **It needs Distiller**, but not open: the shortcut uses the copy of Distiller that made it, or, if that one has moved, Distiller wherever it is now.
+- **Making it again** replaces the earlier shortcut for that game (after you change its icon, say). Distiller never replaces an app that isn't one of its shortcuts. To remove a shortcut, move it to the Trash; the game stays in your library.
+- The shortcut is signed for your Mac only, so it isn't meant to be copied to another Mac.
+
+From a terminal: `distiller games shortcut <game>` makes `/Applications/<Title>.app` (or in another folder with `--to <folder>`).
 
 ## Recording performance
 
