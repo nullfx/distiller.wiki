@@ -18,7 +18,7 @@ A recipe you made can go into the community catalogue, so other players get a wo
 | **Installer** | The official installer link or page, and **This recipe only downloads the publisher's official installer**. For installers that change with updates, which publisher's signature it's **Verified by**. A recipe can carry both the installer's checksum and its publisher's signer: either passing is enough, so a new version of the installer still installs. A signature with a valid timestamp stays valid after the publisher's certificate expires, as long as it was signed while the certificate was valid. |
 | **Community Check** | A passing check for the recipe as it is now (below): **Run Community Check…**, or **Run Again…** after changes. |
 | **Pictures** | Up to three screenshots from the check (choose the cover with **Make Cover**), and the game's icon. |
-| **Report** | Optional: **Include a report of how it ran on this Mac**: your rating (1 to 5 stars), whether it crashed, a recorded session (measured frame rates, from **Record Performance…**) and notes. |
+| **Report** | Optional: **Include a report of how it ran on this Mac**: your rating (0 to 5 stars), whether it crashed, a recorded session (measured frame rates, from **Record Performance…**) and notes. |
 | **Review & Submit** | Everything that will be sent, and **Where it goes**: your GitHub account, the repository and the pull request. **Submit Recipe** (or **Submit Update** for a recipe already submitted). |
 
 ## The community check
@@ -50,7 +50,7 @@ Distiller forks distiller-recipes to your account (maintainers get a branch in t
 
 ## Reports
 
-A report says how a recipe ran on your Mac: your rating (1 to 5 stars), whether the game crashed, notes, and, if you recorded the session, its measured frame rates. It's scored from 0 to 100 (see [scores](Concepts#scores)). Use **Report How It Ran…** on any game, including ones installed from the catalogue (see [Your library](Your-Library#reporting-how-a-game-ran)); signed in to GitHub, Distiller files it on the community repository for you, and a maintainer adds it to the catalogue. Reports include your Mac's chip, GPU cores, memory and macOS version, and nothing else about you.
+A report says how a recipe ran on your Mac: your rating (0 to 5 stars), whether the game crashed, notes, and, if you recorded the session, its measured frame rates. It's scored from 0 to 100 (see [scores](Concepts#scores)). Use **Report How It Ran…** on any game, including ones installed from the catalogue (see [Your library](Your-Library#reporting-how-a-game-ran)); signed in to GitHub, Distiller files it on the community repository for you, and a maintainer adds it to the catalogue. Reports include your Mac's chip, GPU cores, memory and macOS version, and nothing else about you.
 
 ## Reviewing contributions
 

@@ -50,13 +50,13 @@ Before a recipe is shared, the **community check** proves it works for other pla
 
 ## Scores
 
-Each report says how a recipe ran on one Mac: the player's rating (1 to 5 stars: how it was to play), whether the game crashed, and, when the player recorded the session with **Record Performance…**, the frame rates Distiller measured. Each report is scored from 0 to 100:
+Each report says how a recipe ran on one Mac: the player's rating (0 to 5 stars: how it was to play; 0 from Distiller 1.2.3, and on the web form), whether the game crashed, and, when the player recorded the session with **Record Performance…**, the frame rates Distiller measured. Each report is scored from 0 to 100:
 
 | Part | Points | From |
 | --- | --- | --- |
 | Performance | 60 | the average frame rate (up to 60) and the 1% lows (up to 45) |
 | Smoothness | 20 | the share of frames at 30 FPS or faster |
 | Stability | 10 | 10 unless the game crashed |
-| Rating | 10 | 2 per star |
+| Rating | 10 | 2 per star (0 to 5 stars) |
 
 A report that wasn't measured (for example a game drawing with OpenGL, which can't be timed frame by frame yet) is scored from stability and rating only, scaled to 100, and marked *not measured*. A recipe's score is the average of its reports' scores, weighted towards Macs like yours, and shows from its first report.

@@ -74,7 +74,7 @@ The HUD sees games drawing with Metal (D3DMetal, DXMT, DXVK). For games drawing 
 
 After a game's first session longer than two minutes, Distiller asks once whether to share it: **Submit Recipe…** for a recipe you made, or **Report How It Ran…**. **Don't ask after setting up games** stops the question (Settings ▸ Games turns it back on); you can always share from the game's menu.
 
-**Report How It Ran…** asks for your rating (1 to 5 stars), whether the game crashed or had to be quit, the recorded session to include (the newest by default, or none) and notes, and shows the report's score ([how scores work](Concepts#scores)). Signed in to GitHub, **File Report** files it on the community repository for you, with the measured frame rates; otherwise **Open Report Form** opens a pre-filled form on GitHub (rating and crashes, not measured), and nothing is sent until you submit it. Reports include your Mac's chip, GPU cores, memory and macOS version, the Wine build and graphics layer, and nothing else about you.
+**Report How It Ran…** asks for your rating (0 to 5 stars, from **Unplayable** to **Excellent**; click the only lit star again for 0), whether the game crashed or had to be quit, the recorded session to include (the newest by default, or none) and notes, and shows the report's score ([how scores work](Concepts#scores)). Signed in to GitHub, **File Report** files it on the community repository for you, with the measured frame rates; otherwise **Open Report Form** opens a pre-filled form on GitHub (rating and crashes, not measured), and nothing is sent until you submit it. Reports include your Mac's chip, GPU cores, memory and macOS version, the Wine build and graphics layer, and nothing else about you.
 
 **Not Now** closes it.
 

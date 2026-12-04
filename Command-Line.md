@@ -6,10 +6,12 @@ Everything the app does is available from the `distiller` command-line tool, whi
 /Applications/Distiller.app/Contents/Helpers/distiller --help
 ```
 
-To type just `distiller`, link it onto your `PATH`, for example:
+To type just `distiller`, choose **Distiller ▸ Install Command-Line Tool…** (Distiller 1.2.1 and later; also in **Settings ▸ General**). It links `/usr/local/bin/distiller`, which new Terminal windows have on their `PATH`, to the tool inside the app, so the command is always the app's own version and keeps working after updates. macOS asks for your password once, because `/usr/local/bin` belongs to the system; your shell's files aren't changed.
+
+The menu item then reads **Uninstall Command-Line Tool…**, or **Repair Command-Line Tool…** if the link points at a copy of Distiller that has moved or been removed. If something else is already called `distiller` there, Distiller asks before replacing it. To do it yourself instead, **Settings ▸ General ▸ Copy Command** copies the command; in older versions, run:
 
 ```sh
-ln -s /Applications/Distiller.app/Contents/Helpers/distiller /usr/local/bin/distiller
+sudo ln -sfn /Applications/Distiller.app/Contents/Helpers/distiller /usr/local/bin/distiller
 ```
 
 From a source checkout, use `swift run distiller …`. The app and the command line share the same library, bottles and settings, so a game installed in one appears in the other.

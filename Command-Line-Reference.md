@@ -535,7 +535,7 @@ ARGUMENTS:
 
 OPTIONS:
   --stars <stars>         Include a report: your rating of how it was to play,
-                          1 to 5 stars.
+                          0 (unplayable) to 5 stars.
   --crashed               For the report: the game crashed or had to be quit.
   --unmeasured            For the report: leave out the latest recorded session
                           (Record Performance), so it isn't measured.
@@ -952,7 +952,7 @@ ARGUMENTS:
   <game>                  The game ID, from 'distiller games'.
 
 OPTIONS:
-  --stars <stars>         Your rating of how it was to play, 1 to 5 stars.
+  --stars <stars>         Your rating of how it was to play, 0 (unplayable) to 5 stars.
   --crashed               The game crashed or had to be quit.
   --unmeasured            Leave out the recorded session (the report isn't
                           measured).
@@ -971,7 +971,7 @@ ARGUMENTS:
   <game>                  The game ID, from 'distiller games'.
 
 OPTIONS:
-  --stars <stars>         Your rating of how it was to play, 1 to 5 stars.
+  --stars <stars>         Your rating of how it was to play, 0 (unplayable) to 5 stars.
   --crashed               The game crashed or had to be quit.
   --notes <notes>         Anything others should know.
 ```
