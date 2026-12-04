@@ -23,7 +23,15 @@ On a component's row:
 
 Right-click a component for **Make Active**, **Show in Finder** and **Move to Trash**.
 
+When games in your library need a component that isn't installed (a game whose Wine build was removed, say), **Your games need** at the top lists it with the games that need it, and **Get What Your Games Need** downloads and checks it; the title then reads "Your games need 1 component" instead of "Up to date".
+
 Above the list, notices appear only when there's something to do: **Update All** when several updates are waiting, a source that couldn't be checked, and old versions no game needs, with **Remove**.
+
+## Wine families and sources
+
+Recipes name a **Wine family**: `winehq` (WineHQ's releases, built for macOS by Gcenx: **Wine Staging**, the default, **Wine Devel** and **Wine Stable**), `crossover` (built from CodeWeavers' published CrossOver sources) or `sikarugir` (Sikarugir's Wine), and can pin an exact build and version. Steam's and Battle.net's windows need a CrossOver-based build. Some builds leave out common libraries, which come from another build (Wine Staging); Distiller adds them and checks every library loads.
+
+Installing a recipe gets the Wine build, graphics layer and winetricks it names first, each downloaded from its publisher and checked against its listed checksum. A family no source provides yet asks you to describe where it comes from (its GitHub repository and file), downloads it only with GitHub's checksum, and can submit it to the community repository. From a terminal: `distiller sources list` (every source and the versions it lists), `distiller sources refresh`, `distiller sources install <tag> --version <v>`, and `distiller games repair` for games missing a build.
 
 ## Keeping components up to date
 
@@ -37,7 +45,7 @@ Above the list, notices appear only when there's something to do: **Update All**
 
 **Check for Updates** in Components, **Check Now** in Settings and **Distiller ▸ Check for Updates…** check right away in every mode.
 
-Distiller checks each component it can download again (Wine Staging and Devel builds, DXVK, DXMT and winetricks) against its publisher's latest release. **D3DMetal and Wine builds you imported aren't checked**, since they come from your own downloads. If one source can't be reached, the others are still checked, and a notice says which one failed.
+Distiller checks each component it can download again (Wine builds, DXVK, DXMT and winetricks) against the **published sources**: the community repository's list of where each comes from and the exact versions Distiller may download, each with its checksum. New versions reach that list as reviewed pull requests (the repository's update workflow proposes them daily), so checking is one small download and never needs a GitHub account; if it can't be reached, the list from last time is used and a notice says so. A version known not to work is never chosen by itself. **D3DMetal and Wine builds you imported aren't checked**, since they come from your own downloads.
 
 An update installs **next to** the version it replaces, and becomes the **active** version.
 

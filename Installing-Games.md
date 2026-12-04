@@ -13,7 +13,7 @@ There are four ways to add a game:
 
 A website link only names a catalogue game and recipe. Distiller looks both up in the catalogue itself (downloading it again if needed) and shows **Install *Game*?** with:
 
-- the recipe, its graphics layer and its rating;
+- the recipe, its graphics layer and its score;
 - where the game comes from (for example, the publisher's installer and its address);
 - a reminder that Windows programs run with your permissions (Wine isn't a sandbox), so install games you trust;
 - if you already have the game, how many copies, with **Show in Library**.

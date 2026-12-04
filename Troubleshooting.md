@@ -3,7 +3,7 @@
 ## A game won't start, or closes at once
 
 1. **Read the launch log.** **Show Log** (in the game's menu or the workshop) opens Wine's output from the last session. Lines starting with `err:` are usually the useful ones; a missing DLL (`Library … not found`) means a runtime component is missing.
-2. **Try another graphics layer.** In the [recipe workshop](Recipe-Workshop#wine), change **Graphics**: D3DMetal handles DirectX 12; DXMT only DirectX 10 and 11; DXVK DirectX 9 to 11; WineD3D is the most compatible and usually the slowest. Many Unreal and Unity games accept `-dx11` as a launch argument to avoid DirectX 12.
+2. **Try another graphics layer or Wine build.** In the game's settings ▸ **Bottle** ▸ **Setups**, **Try Another Setup…** tries it beside its own setup (see [Trying other setups](Your-Library#trying-other-setups)): D3DMetal handles DirectX 10 to 12 (64-bit games); DXMT and DXVK for macOS DirectX 10 and 11; DirectX 9 and older games always draw with WineD3D (OpenGL), whatever the recipe names, so for those the Wine build matters more: CrossOver-based builds such as Sikarugir's often run them much more smoothly. Many Unreal and Unity games accept `-dx11` as a launch argument to avoid DirectX 12.
 3. **Add the runtime it needs.** A missing `VCRUNTIME140_1.dll`, for example, means the Visual C++ runtime: add `vcrun2022` under **Winetricks**.
 4. **Change one thing at a time**, save, and play again.
 5. **Ask the troubleshooting assistant** (below): it reads the logs, the game's own logs and crash dumps, and the program, and suggests what to change.
@@ -25,6 +25,10 @@ If a step shows no progress for a long time (an hour on a .NET step, say), cance
 
 Many installers exit normally when they were cancelled or hit an error. Distiller checks the game's program is in the bottle afterwards; if it isn't, the game stays in your library with **Finish Setup…** and Distiller tells you. Remove it from the library (that removes its bottle too) and install again. If the installer showed an error, note it for a report.
 
+## A game is disabled: "No installed component provides …"
+
+The game's Wine build (or graphics layer) isn't installed, for example it was removed. Its row offers **Get *build***, and Components and the Setup Assistant list it under **Your games need** with **Get What Your Games Need**; from a terminal, `distiller games repair`. Another Wine family doesn't count: a game stays with the family its bottle was made with.
+
 ## A game stopped working after an update
 
 - If Distiller saved a [restore point](Components-and-Updates#restore-points), **Roll Back** (after the first session, or in the workshop's **Bottle** tab) puts the game back on its old Wine.
@@ -39,9 +43,16 @@ A game used in place from another drive, or Wine builds and bottles kept on an e
 
 Capturing needs **Screen Recording** permission: System Settings ▸ Privacy & Security ▸ Screen & System Audio Recording, then allow Distiller (the check's panel has **Open Privacy Settings**). The game's own screenshot key works too; the check collects those.
 
+## Recording shows no frame rate
+
+Record Performance reads frame timings from Apple's Metal performance HUD, which sees games drawing with Metal (D3DMetal, DXMT, DXVK). Games drawing with OpenGL through WineD3D (DirectX 9 and older) report Wine's own estimate every 1.5 seconds instead, once they're past their first screens; those readings are approximate and don't count as measured in reports. Games started through Steam can't be recorded yet.
+
 ## Known issues
 
-- **Battle.net's client doesn't open** under the current Wine builds (Wine 11): it installs, but its main window never appears (Wine itself crashes in it). The same happens on Linux with Wine 11. A different Wine build is the likely fix; this is being looked at along with launchers.
+- **Steam's and Battle.net's windows are black or don't open** with WineHQ's builds (Wine Staging, Devel, Stable): they need a CrossOver-based build. Their recipes use the `sikarugir` family; Sikarugir 10.0_8 works, while 11.0 and 11.0_1 fail to start Wine's setup and are marked so, so Distiller doesn't choose them.
+- **`-vulkan` doesn't work in Portal 2 and games on its engine**: their own DirectX 9-to-Vulkan layer needs features MoltenVK doesn't have ("Failed to create D3D device"). Leave it out; they run with WineD3D.
+- **Portal Stories: Mel and Portal Reloaded say "Failed to create D3D device"** the first time, before they've saved video settings: they start full screen in a display mode macOS doesn't offer. Add `-windowed -w 1920 -h 1080` to their launch options.
+- **Minimizing a game running with DXMT can close it**: the window becomes zero-sized and Metal refuses it. Hide the game with ⌘H instead.
 - **A Battle.net-style installer can't reach its helper** (error BLZBNTBTS0000005C) when run from Wine's view of the Mac (`Z:`). Distiller now runs installers from the Windows user's Downloads folder on `C:`, which fixes it.
 
 ## The AI troubleshooting assistant

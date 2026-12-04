@@ -19,7 +19,7 @@
 
 - **No tracking.** Distiller has no analytics, telemetry or crash uploads.
 - **Reports and submissions happen only when you send them.** A report includes your Mac's chip, GPU cores, memory and macOS version, and nothing else about you.
-- **Network use** is for what you ask for: the community catalogue (to browse and install), publishers' download sites (game installers, Wine builds and graphics layers; winetricks downloads Windows components such as fonts and runtimes from their publishers, Microsoft for most), GitHub's API (update checks, and the sign-in and submissions you make), and the publisher pages you open in the download window. None of it carries anything about you beyond what a web request does.
+- **Network use** is for what you ask for: the community catalogue and its list of component sources (to browse, install and check for updates), publishers' download sites (game installers, Wine builds and graphics layers; winetricks downloads Windows components such as fonts and runtimes from their publishers, Microsoft for most), GitHub's API (Distiller's own update check, and the sign-in, submissions, reports and reviews you make), and the publisher pages you open in the download window. None of it carries anything about you beyond what a web request does.
 
 ## Reporting a security problem
 

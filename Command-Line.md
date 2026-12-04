@@ -43,7 +43,28 @@ distiller games                                  # your library, with game IDs
 distiller launch <game>                          # play, and wait for it to exit
 ```
 
-`distiller install` prints every step before it starts and its progress as it goes. When a recipe needs you to download the installer from the publisher's page, it shows the page and asks for the path of the file you downloaded (or take it with `--file <id>=<path>`); the file is checked before it's used. Games used in place from another drive take `--folder <id>=<path>` and `--link`.
+`distiller install` first gets the Wine build, graphics layer and winetricks the recipe names if they aren't installed (each checked against its listed checksum; it asks before a source labelled as including D3DMetal), then prints every step before it starts and its progress as it goes. A Steam game's recipe installs through your Steam instead. When a recipe needs you to download the installer from the publisher's page, it shows the page and asks for the path of the file you downloaded (or take it with `--file <id>=<path>`); the file is checked before it's used. Games used in place from another drive take `--folder <id>=<path>` and `--link`.
+
+Launchers, recording and shortcuts:
+
+```sh
+distiller bottles running                        # what's running in each bottle (Steam's and Battle.net's games too)
+distiller games steam-options <steam-entry> --start big_picture --friends offline
+distiller launch <game> --measure                # record the frame rate to the launch log
+distiller performance summary <launch log>       # summarise a measured launch's frames
+distiller performance list <game>                # recordings made with Record Performance
+distiller games shortcut <game>                  # make /Applications/<Title>.app
+```
+
+Trying other setups (another Wine or graphics layer, beside the game's own):
+
+```sh
+distiller games setups wines                     # Wine builds a setup can use
+distiller games setups try <game> --wine sikarugir@10.0_8 --graphics dxmt
+distiller games setups list <game>               # the game's setups, with their best recordings
+distiller games setups play <game> <setup> --measure
+distiller games setups use <game> <setup>        # use it (switch back with: games rebuild <game> --switch-back)
+```
 
 Trying something for one launch, without changing the recipe:
 
@@ -64,6 +85,9 @@ distiller components update wine-staging          # just one
 distiller components use wine-staging@11.21       # make a version active (holds the component)
 distiller components clean --dry-run              # what would be removed
 distiller components updates auto                 # update mode: ask, auto or off
+distiller sources list                            # where each component comes from, and the versions listed
+distiller sources refresh                         # download the published sources again
+distiller games repair                            # get what your games need that isn't installed
 ```
 
 Per game:
@@ -105,8 +129,10 @@ distiller recipe check-signature Setup.exe            # who signed an installer
 ```sh
 distiller github login                                       # sign in with a one-time code
 distiller recipe community-check <game>                      # prove the recipe works from a clean start
-distiller recipe submit <game> --tier gold --confirm         # open the pull request (with a report)
-distiller community report-link <game> --tier silver         # a pre-filled report form for any game
+distiller recipe submit <game> --stars 4 --confirm          # open the pull request (with a report)
+distiller community report <game> --stars 4                 # file a report (measured if you recorded a session)
+distiller community report-link <game> --stars 3            # a pre-filled report form, without signing in
+distiller review list                                       # collaborators: pull requests to test and review
 ```
 
 ## Storage and logs

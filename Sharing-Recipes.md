@@ -18,7 +18,7 @@ A recipe you made can go into the community catalogue, so other players get a wo
 | **Installer** | The official installer link or page, and **This recipe only downloads the publisher's official installer**. For installers that change with updates, which publisher's signature it's **Verified by**. |
 | **Community Check** | A passing check for the recipe as it is now (below): **Run Community Check…**, or **Run Again…** after changes. |
 | **Pictures** | Up to three screenshots from the check (choose the cover with **Make Cover**), and the game's icon. |
-| **Report** | Optional: **Include a report of how it ran on this Mac**, with a rating (**How did it run?**), **Average FPS** and notes. |
+| **Report** | Optional: **Include a report of how it ran on this Mac**: your rating (1 to 5 stars), whether it crashed, a recorded session (measured frame rates, from **Record Performance…**) and notes. |
 | **Review & Submit** | Everything that will be sent, and **Where it goes**: your GitHub account, the repository and the pull request. **Submit Recipe** (or **Submit Update** for a recipe already submitted). |
 
 ## The community check
@@ -50,14 +50,19 @@ Distiller forks distiller-recipes to your account (maintainers get a branch in t
 
 ## Reports
 
-A report says how a recipe ran on your Mac, rated **Platinum** to **Borked** (see [ratings](Concepts#ratings)), with an optional frame rate and notes. Use **Report How It Ran…** on any game, including ones installed from the catalogue (see [Your library](Your-Library#reporting-how-a-game-ran)). Reports include your Mac's chip, GPU cores, memory and macOS version, and nothing else about you.
+A report says how a recipe ran on your Mac: your rating (1 to 5 stars), whether the game crashed, notes, and, if you recorded the session, its measured frame rates. It's scored from 0 to 100 (see [scores](Concepts#scores)). Use **Report How It Ran…** on any game, including ones installed from the catalogue (see [Your library](Your-Library#reporting-how-a-game-ran)); signed in to GitHub, Distiller files it on the community repository for you, and a maintainer adds it to the catalogue. Reports include your Mac's chip, GPU cores, memory and macOS version, and nothing else about you.
+
+## Reviewing contributions
+
+Collaborators on distiller-recipes see **Review Pull Requests** in the Community tab: open pull requests that add Wine versions (the repository's update workflow opens these daily), sources or recipes. Each shows what it changes, with anything unusual pointed out (a new publisher, another download, a changed checksum). **Check** downloads a new version, matches its checksum, checks its libraries and makes a bottle with it; **Install for Testing…** installs a recipe from the pull request, and **Play** starts it. It all happens in a workspace apart from your games, removed with **Done Reviewing** (or **Remove** once the pull request is merged or closed). **Approve** or **Request Changes** posts your review on GitHub with what you tested (on your own pull requests, **Comment**, since GitHub doesn't let you approve your own); merging stays on GitHub. From a terminal: `distiller review list|show|test|install|launch|approve|request-changes|done`.
 
 ## On the command line
 
 ```sh
 distiller github login
 distiller recipe community-check <game>
-distiller recipe submit <game> --tier gold --confirm
+distiller recipe submit <game> --stars 4 --confirm
+distiller community report <game> --stars 4
 ```
 
 See [Command-line reference](Command-Line-Reference#distiller-recipe-submit).
