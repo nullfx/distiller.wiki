@@ -4,6 +4,8 @@ Distiller installs and runs Windows games on Apple silicon Macs with [Wine](http
 
 > **Status: early development.** Games install and run from recipes on real Macs, including Steam and Battle.net with the games they install; recipes can be created in the app, checked, tried with other setups and shared with the community with measured reports. Expect rough edges, and please report what you find.
 
+**Your games as Mac apps:** any game can have an app of its own, with its icon, that you keep in the Dock or open from Launchpad and Spotlight; it starts the game without opening Distiller. See [Shortcut apps](Your-Library#shortcut-apps).
+
 ## Start here
 
 - [[Installing Distiller|Installing-Distiller]]: download, requirements, the first-run Setup Assistant.
@@ -12,7 +14,7 @@ Distiller installs and runs Windows games on Apple silicon Macs with [Wine](http
 
 ## Playing games
 
-- [[Your library|Your-Library]]: playing, stopping, Steam and Battle.net, recording performance, shortcut apps, reports, trying other setups, removing games.
+- [[Your library|Your-Library]]: playing, stopping, Steam and Battle.net, [shortcut apps](Your-Library#shortcut-apps), recording performance, reports, trying other setups, removing games.
 - [[Installing games|Installing-Games]]: from the catalogue, a website link or a recipe file; the install window.
 - [[The community catalogue|Community-Catalogue]]: finding games and recipes that work on Macs like yours.
 
