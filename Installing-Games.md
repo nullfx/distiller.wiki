@@ -39,7 +39,7 @@ When it finishes, the window says the game is installed and in your library.
 
 ### Installers that show a window
 
-When the recipe runs an installer, its window appears: follow its steps as you would on Windows. The step's note says so. Some installers finish by starting a launcher or the game itself (Battle.net does): Distiller notices when the recipe's program is running from the game's folder and finishes the install, without waiting for you to close it.
+When the recipe runs an installer, its window appears: follow its steps as you would on Windows. The step's note says so. Some installers finish by starting a launcher or the game itself (Battle.net does): Distiller notices when the recipe's program is running from the game's folder and finishes the install, without waiting for you to close it. Others finish silently and leave only Wine's own helpers running (Steam's does): once the recipe's program is there and nothing but Wine is left, the install finishes too.
 
 ### When an installer is cancelled or fails
 

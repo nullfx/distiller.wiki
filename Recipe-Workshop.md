@@ -56,7 +56,7 @@ Curated options for the chosen graphics layer, such as asynchronous shader compi
 
 ## Recipe File
 
-The recipe as YAML, checked as you type (**Valid recipe**, or what's wrong). **Save YAML** saves it, **Revert** throws away your edits. **Open in Editor** opens the game's `recipe.yaml` (next to its bottle) in your own editor; choose **Reload from File** after saving it there. **Export…** saves a copy anywhere.
+The recipe as YAML, checked as you type (**Valid recipe**, or what's wrong). **Save YAML** saves it, **Revert** throws away your edits. The editor is plain text: quotes and dashes stay as you type them (no "smart" substitutions that would break YAML), and edits you haven't saved survive the recipe changing underneath (a launcher's sync, say). **Open in Editor** writes the tab's text to the game's recipe file and opens it in your own editor; save it there and come back to Distiller, and your changes appear in the tab for **Save YAML**. For a Steam or Battle.net game, the launcher's own arguments (such as `-applaunch <id>`) are always put back in their place, so edits can't duplicate or lose them. **Export…** saves a copy anywhere.
 
 The format is described by the schemas in [nullfx/distiller-recipes](https://github.com/nullfx/distiller-recipes), and the website's [recipe format](https://nullfx.github.io/distiller/docs/#recipes) section shows an example.
 

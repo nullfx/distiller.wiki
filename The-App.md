@@ -28,7 +28,7 @@ While Distiller is working on something long (installing, downloading, rolling b
 
 - **Did *Game* work on Wine *X*?** After a game's first session on a newer Wine build: **It Works** removes the copy of its bottle Distiller saved before the move; **Roll Back** puts that copy back and keeps the game on its old Wine; **Not Sure Yet** decides later. See [Restore points](Components-and-Updates#restore-points).
 - **Does *Game* work in its rebuilt bottle?** After the first session in a rebuilt bottle: **Keep New Bottle** or **Switch Back**. See [Rebuilding a bottle](Components-and-Updates#rebuilding-a-games-bottle).
-- **Report *Game*** After a session of more than two minutes: how did it run? See [Reporting how a game ran](Your-Library#reporting-how-a-game-ran).
+- **Share *Game* with other players?** Once per game, after its first session of more than two minutes: **Submit Recipe…** for a recipe you made, or **Report How It Ran…**; **Don't ask after setting up games** stops the question (Settings ▸ Games turns it back on). See [Reporting how a game ran](Your-Library#reporting-how-a-game-ran).
 
 ## Menus and shortcuts
 
@@ -43,12 +43,13 @@ While Distiller is working on something long (installing, downloading, rolling b
 
 ## Settings
 
-**Distiller ▸ Settings…** has four tabs:
+**Distiller ▸ Settings…** has five tabs:
 
 | Tab | Settings |
 | --- | --- |
 | **Storage** | Where Wine builds and bottles are kept (**Change…**, **Show in Finder**), and **Logs**: how much they take now, **Keep logs for** (3, 7, 14, 30 or 90 days, or until the size limit), **Keep at most** (from 250 MB to 5 GB, or no limit), **Clean Up Now**. |
 | **Updates** | **Distiller**: your version, and a newer one with **Install and Relaunch**. **Wine builds, graphics layers and winetricks**: how Distiller keeps them up to date (check and ask before installing; install automatically; don't check), **Keep restore points** (until I confirm the game works; up to 1, 7 or 30 days; until I remove it), and **Check Now**. See [[Components and updates|Components-and-Updates]]. |
+| **Games** | **Use ⌘ as Ctrl in Windows programs** (on: ⌘C, ⌘V and other shortcuts work in Windows programs, and the clipboard is shared with your Mac) and **Use Option as Alt in Windows programs** (off), applied the next time a game or launcher starts; **Always start games ready to record performance**; **Ask to share a game after its first session**. |
 | **GitHub** | Signing in (with a one-time code) to share recipes and reports, and signing out. See [[Sharing recipes|Sharing-Recipes]]. |
 | **AI Assistant** | **Let AI assistants troubleshoot games** (off until you turn it on), the server command, and **Connection Steps…**. See [Troubleshooting](Troubleshooting#the-ai-troubleshooting-assistant). |
 

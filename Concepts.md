@@ -27,7 +27,7 @@ A bottle is **not a sandbox**: Windows programs in it run with your permissions 
 | Component | What it is |
 | --- | --- |
 | **Wine build** | The software that runs Windows programs on macOS. Distiller installs Wine Staging (or Wine Devel) builds for macOS. |
-| **Graphics layer** | Translates the game's Direct3D graphics for your Mac: **D3DMetal** (Apple's, Direct3D 9–12 on Metal, imported from your own Game Porting Toolkit download), **DXMT** (Direct3D 10 and 11 on Metal), **DXVK** (Direct3D 9–11 on Vulkan through MoltenVK), or **WineD3D** (Wine's own, through OpenGL; the most compatible and usually the slowest). |
+| **Graphics layer** | Translates the game's Direct3D graphics for your Mac: **D3DMetal** (Apple's, Direct3D 10–12 on Metal for 64-bit games, imported from your own Game Porting Toolkit download), **DXMT** (Direct3D 10 and 11 on Metal, 32- and 64-bit), **DXVK for macOS** (Direct3D 10 and 11 on Vulkan through MoltenVK), or **WineD3D** (Wine's own, through OpenGL; the most compatible and usually the slowest). Direct3D 9 and older games always draw with WineD3D, whichever layer the recipe names; for them the Wine build makes the difference (CrossOver-based builds such as Sikarugir's often run them much more smoothly). |
 | **winetricks** | The tool that installs Windows runtime components (fonts, .NET Framework, Visual C++ runtimes, DirectX extras) into a bottle. |
 
 Each component has one **active** version, which new games use. A game can follow updates or stay on a version you choose. See [[Components and updates|Components-and-Updates]].

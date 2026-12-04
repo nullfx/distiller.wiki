@@ -15,7 +15,7 @@ A recipe you made can go into the community catalogue, so other players get a wo
 | Step | What it checks |
 | --- | --- |
 | **Details** | The game's catalogue entry, for the first recipe of a game: **Publisher**, **Developer**, **Release year**, **Website**, genres and a description. |
-| **Installer** | The official installer link or page, and **This recipe only downloads the publisher's official installer**. For installers that change with updates, which publisher's signature it's **Verified by**. |
+| **Installer** | The official installer link or page, and **This recipe only downloads the publisher's official installer**. For installers that change with updates, which publisher's signature it's **Verified by**. A recipe can carry both the installer's checksum and its publisher's signer: either passing is enough, so a new version of the installer still installs. A signature with a valid timestamp stays valid after the publisher's certificate expires, as long as it was signed while the certificate was valid. |
 | **Community Check** | A passing check for the recipe as it is now (below): **Run Community Check…**, or **Run Again…** after changes. |
 | **Pictures** | Up to three screenshots from the check (choose the cover with **Make Cover**), and the game's icon. |
 | **Report** | Optional: **Include a report of how it ran on this Mac**: your rating (1 to 5 stars), whether it crashed, a recorded session (measured frame rates, from **Record Performance…**) and notes. |
