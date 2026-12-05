@@ -16,6 +16,7 @@ Run the tool inside the app as `/Applications/Distiller.app/Contents/Helpers/dis
 - [`distiller games`](#distiller-games): List the games in your library.
 - [`distiller launch`](#distiller-launch): Start a game and wait for it to exit.
 - [`distiller community`](#distiller-community): Browse shared recipes and report results.
+- [`distiller capture`](#distiller-capture): Capture the game's window in the app's open capture panel.
 - [`distiller github`](#distiller-github): Sign in to GitHub to submit recipes.
 - [`distiller storage`](#distiller-storage): Show or change where Wine builds and bottles are kept.
 - [`distiller mcp`](#distiller-mcp): Run a Model Context Protocol server so an assistant can help troubleshoot games.
@@ -975,6 +976,25 @@ OPTIONS:
                           5 stars.
   --crashed               The game crashed or had to be quit.
   --notes <notes>         Anything others should know.
+```
+
+## `distiller capture`
+
+Capture the game's window in the app's open capture panel.
+
+```text
+Asks the Distiller app's open capture panel (the community check's, or Play and
+Capture in the Submit window) to capture the game's window, like its Capture
+button. Use it when the game keeps ⌃⌥⌘S for itself: run it from a terminal on
+another display or Space, or with --delay and switch back to the game before it
+fires.
+```
+
+```text
+USAGE: distiller capture [--delay <delay>]
+
+OPTIONS:
+  --delay <delay>         Seconds to wait before capturing (0–60). (default: 0)
 ```
 
 ## `distiller github`
