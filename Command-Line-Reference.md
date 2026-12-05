@@ -368,7 +368,7 @@ Add --dry-run to print the recipe without installing.
 ```
 
 ```text
-USAGE: distiller recipe create --title <title> [--folder <folder>] [--exe <exe>] [--link] [--installer <installer>] [--manual] [--slug <slug>] [--id <id>] [--graphics <graphics>] [--winetricks <winetricks>] [--windows <windows>] [--dry-run]
+USAGE: distiller recipe create --title <title> [--folder <folder>] [--exe <exe>] [--link] [--installer <installer>] [--manual] [--slug <slug>] [--graphics <graphics>] [--winetricks <winetricks>] [--windows <windows>] [--dry-run]
 
 OPTIONS:
   --title <title>         The game's title.
@@ -379,7 +379,6 @@ OPTIONS:
   --installer <installer> A Windows installer (.exe or .msi).
   --manual                An empty bottle; install things yourself afterwards.
   --slug <slug>           Game ID (defaults to one made from the title).
-  --id <id>               Recipe ID (defaults to the graphics layer).
   --graphics <graphics>   d3dmetal, dxmt, dxvk or wined3d (defaults to what the
                           program suggests). (values: d3dmetal, dxmt, dxvk,
                           wined3d)
@@ -952,7 +951,8 @@ ARGUMENTS:
   <game>                  The game ID, from 'distiller games'.
 
 OPTIONS:
-  --stars <stars>         Your rating of how it was to play, 0 (unplayable) to 5 stars.
+  --stars <stars>         Your rating of how it was to play, 0 (unplayable) to
+                          5 stars.
   --crashed               The game crashed or had to be quit.
   --unmeasured            Leave out the recorded session (the report isn't
                           measured).
@@ -971,7 +971,8 @@ ARGUMENTS:
   <game>                  The game ID, from 'distiller games'.
 
 OPTIONS:
-  --stars <stars>         Your rating of how it was to play, 0 (unplayable) to 5 stars.
+  --stars <stars>         Your rating of how it was to play, 0 (unplayable) to
+                          5 stars.
   --crashed               The game crashed or had to be quit.
   --notes <notes>         Anything others should know.
 ```

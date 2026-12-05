@@ -12,7 +12,7 @@ When a game has no recipe yet, **File ▸ Create Recipe…** (⌘N, or **Add Gam
 
 ## Step 2: Name the game and recipe
 
-The **Game title**, its **Game ID** (a short name used in links, filled in for you), the **Publisher**, and the **Recipe name** and **Recipe ID** (for example *DXMT, DirectX 11 mode* and `dxmt`). A game can have several recipes. **Notes for other players** are optional (for example, a setting to change in the game).
+The **Game title**, its **Game ID** (a short name used in links, filled in for you), the **Publisher**, and an optional **Recipe name** (for example *High settings*). A game can have several recipes, its configurations. You don't name the recipe's ID: from Distiller 1.2.4 it's made from the recipe's setup (see [[Configurations|Concepts#configurations]]). **Notes for other players** are optional (for example, a setting to change in the game).
 
 ## Step 3: Choose how it runs
 

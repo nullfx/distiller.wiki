@@ -46,11 +46,18 @@ Distiller asks only for access to public repositories (`public_repo`), and keeps
 
 ## What happens when you submit
 
-Distiller forks distiller-recipes to your account (maintainers get a branch in the repository itself), commits the recipe, the game's catalogue entry if it's the game's first recipe, your chosen screenshots and the game's icon, and the report if you included one, then opens a **pull request**. A maintainer reviews it; once merged, the recipe appears on the website and in everyone's Community tab. Submitting again while the pull request is open updates it.
+Distiller forks distiller-recipes to your account (maintainers get a branch in the repository itself), commits the recipe, the game's catalogue entry if it's the game's first recipe, your chosen screenshots and the game's icon, and the report if you included one, then opens a **pull request**. Before you submit, the window says where the recipe goes among the game's published ones (Distiller 1.2.4 and later):
+
+- **A new configuration**: nobody has shared this setup yet.
+- **A variant** (`…-2`, `…-3`): the same configuration is published with other settings, so yours is added beside it. Neither replaces the other.
+- **A revision**: it's your own published variant (you're one of its authors), so this updates it.
+- **Already published**: the same settings are in the catalogue already. Nothing is sent; use **Report How It Ran…** to add how it ran on your Mac.
+
+A maintainer reviews it; once merged, the recipe appears on the website and in everyone's Community tab. Submitting again while the pull request is open updates it.
 
 ## Reports
 
-A report says how a recipe ran on your Mac: your rating (0 to 5 stars), whether the game crashed, notes, and, if you recorded the session, its measured frame rates. It's scored from 0 to 100 (see [scores](Concepts#scores)). Use **Report How It Ran…** on any game, including ones installed from the catalogue (see [Your library](Your-Library#reporting-how-a-game-ran)); signed in to GitHub, Distiller files it on the community repository for you, and a maintainer adds it to the catalogue. Reports include your Mac's chip, GPU cores, memory and macOS version, and nothing else about you.
+A report says how a recipe ran on your Mac: your rating (0 to 5 stars), whether the game crashed, notes, and, if you recorded the session, its measured frame rates. It's scored from 0 to 100 (see [scores](Concepts#scores)). Use **Report How It Ran…** on any game, including ones installed from the catalogue (see [Your library](Your-Library#reporting-how-a-game-ran)); signed in to GitHub, Distiller files it on the community repository for you, and a maintainer adds it to the catalogue (they add the **report** label to the issue, which turns it into a pull request). A report is about the published recipe your game runs, and which version of it. If your setup isn't in the catalogue as it is (it's new, or you changed its settings), Distiller asks you to **Submit Recipe…** instead, which can include the report. Reports include your Mac's chip, GPU cores, memory and macOS version, and nothing else about you.
 
 ## Reviewing contributions
 

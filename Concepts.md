@@ -12,7 +12,20 @@ A **recipe** is a short YAML file that describes how to install one game and run
 - **how it starts**: the program to launch, its arguments and environment variables (tuning options for the graphics layer, for example);
 - **adjustments for particular Macs** (**overlays**), such as capping the frame rate on Macs with less than 16 GB of memory.
 
-Recipes are data, not programs: they can't run commands on your Mac, and every path in them stays inside the game's bottle (see [[Safety and privacy|Safety-and-Privacy]]). A game can have several recipes, for example one per graphics layer. Recipes from the community catalogue are ranked by how they ran on Macs like yours.
+Recipes are data, not programs: they can't run commands on your Mac, and every path in them stays inside the game's bottle (see [[Safety and privacy|Safety-and-Privacy]]). A game can have several recipes, its configurations (below). Recipes from the community catalogue are ranked by how they ran on Macs like yours.
+
+## Configurations
+
+From Distiller 1.2.4, a game's recipes are its **configurations**: ways to run it. A configuration is the mix of
+
+- the Wine distribution (WineHQ's Wine Staging, CrossOver-based, Sikarugir…) and its version, when the recipe pins one;
+- the graphics layer (D3DMetal, DXMT, DXVK, WineD3D) and its version, when pinned;
+- the winetricks components it installs;
+- optionally, the Macs it's built for (**Built for** in the workshop: memory, chip), for example low textures for 8 GB Macs.
+
+Its **ID** is the game's ID and a short code made from those, such as `guild-wars-2-3f9a1c07`. Distiller makes it (you never type one), so the same setup gets the same ID on every Mac, and the workshop shows it. Using another setup gives the recipe a new ID.
+
+Recipes with the same configuration but other settings (launch options, environment variables, registry) are **variants** of it: `guild-wars-2-3f9a1c07-2`, `-3`… They're published side by side, each with its own reports, and never replace each other. Only a variant's own authors can revise it.
 
 ## Bottle
 
@@ -50,7 +63,7 @@ Before a recipe is shared, the **community check** proves it works for other pla
 
 ## Scores
 
-Each report says how a recipe ran on one Mac: the player's rating (0 to 5 stars: how it was to play; 0 from Distiller 1.2.3, and on the web form), whether the game crashed, and, when the player recorded the session with **Record Performance…**, the frame rates Distiller measured. Each report is scored from 0 to 100:
+Each report says how a recipe ran on one Mac: the player's rating (0 to 5 stars: how it was to play; 0 from Distiller 1.2.3, and on the web form), whether the game crashed, and, when the player recorded the session with **Record Performance…**, the frame rates Distiller measured, with the Wine build and graphics layer that session ran with. Each report is scored from 0 to 100:
 
 | Part | Points | From |
 | --- | --- | --- |
@@ -60,3 +73,5 @@ Each report says how a recipe ran on one Mac: the player's rating (0 to 5 stars:
 | Rating | 10 | 2 per star (0 to 5 stars) |
 
 A report that wasn't measured (for example a game drawing with OpenGL, which can't be timed frame by frame yet) is scored from stability and rating only, scaled to 100, and marked *not measured*. A recipe's score is the average of its reports' scores, weighted towards Macs like yours, and shows from its first report.
+
+Which recipe is listed first also counts how many people reported it: the score is pulled toward 50 as if it had three more reports of 50, so one perfect report ranks about 62 while hundreds of reports averaging 80 rank about 80. Recipes built for your kind of Mac come first. The score shown is still the plain average. Each report records which version of its recipe it ran; when a recipe changes, its older reports still count and are marked as from an earlier version.
