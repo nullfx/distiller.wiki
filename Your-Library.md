@@ -22,6 +22,8 @@ Install Steam or Battle.net like any game, from its recipe. Every game you then 
 
 A Steam game's recipe installs through the Steam you already have: Distiller asks Steam to install the game, and it appears under Steam, with the recipe's launch options, once Steam has finished.
 
+**Launcher setups (1.3).** A community recipe for a Steam or Battle.net game names the launcher setup it was tested in (its [bottle stage](Concepts#launcher-stages)). Installing it asks the Steam in your library that's set up that way to install the game. If you don't have that setup yet, Distiller offers to **Set Up Steam**: it installs Steam from its installer in a new bottle with that setup; sign in there, and Steam installs the game. You can have several Steams side by side, one per setup, each with its own games. Battle.net can't be asked to install a game, so Distiller tells you to install it in Battle.net, and the recipe's options are applied when it appears.
+
 When a recipe has adjustments for Macs like yours (overlays), the game shows **Tuned for this Mac:** and what was changed, such as a frame-rate cap on Macs with less than 16 GB of memory.
 
 **Before a game's first launch on a newer Wine build**, Distiller saves a restore point and updates the game's bottle; the status bar shows *Saving a restore point…* and *Updating …'s bottle to Wine …*. This can take a minute. See [Restore points](Components-and-Updates#restore-points).

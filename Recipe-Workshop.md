@@ -6,6 +6,12 @@ Changes to the Windows version, registry, graphics layer or winetricks are appli
 
 ## Settings
 
+For a game a launcher installed (Steam, Battle.net), Settings has only what's the game's own: its **Launch options** (Steam passes them to the game) and **Runs through**. Everything else belongs to the launcher's bottle and is set in the launcher's recipe (**Open Steam's Recipe**).
+
+### Runs through
+
+Some games start through a launcher of their own, which Steam starts first (Baldur's Gate 3's Larian Launcher, for example). **Add the Game's Own Launcher…** names it: a **Name**, its **Program** in the game's folder (**Choose…** opens the folder), the **Arguments it adds**, and the **Arguments that skip it** if the game has them. **Skip it** starts the game without that launcher; the minus button removes it. It's shared with the recipe as a [launch stage](Concepts#launcher-stages), so Distiller and other players know which program is the game.
+
 ### Program to launch
 
 **Program** lists the Windows programs in the game's bottle; choose the game's `.exe`. If it isn't listed, run the game's installer from the **Bottle** tab first, then **Look for Programs Again**.

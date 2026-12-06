@@ -16,8 +16,8 @@ A recipe you made can go into the community catalogue, so other players get a wo
 | --- | --- |
 | **Details** | The game's catalogue entry, for the first recipe of a game: **Publisher**, **Developer**, **Release year**, **Website**, genres and a description. |
 | **Installer** | The official installer link or page, and **This recipe only downloads the publisher's official installer**. For installers that change with updates, which publisher's signature it's **Verified by**. A recipe can carry both the installer's checksum and its publisher's signer: either passing is enough, so a new version of the installer still installs. A signature with a valid timestamp stays valid after the publisher's certificate expires, as long as it was signed while the certificate was valid. |
-| **Community Check** | A passing check for the recipe as it is now (below): **Run Community Check…**, or **Run Again…** after changes. |
-| **Pictures** | Up to three screenshots from the check (choose the cover with **Make Cover**), and the game's icon. |
+| **Community Check** | A passing check for the recipe as it is now (below): **Run Community Check…**, or **Run Again…** after changes. For a Steam or Battle.net game, **Use Install Log** when the log vouches for it ([below](#games-a-launcher-installs)). |
+| **Pictures** | Every screenshot you've captured, to choose from: the **Cover** and two more (click a capture to share it or not, double-click to see it larger, right-click for **Make Cover** and **Remove**). **Play and Capture…** starts the game, or attaches to it when it's running, to capture more. The game's icon: **Choose Icon…** takes an image or another program's icon if the one read from the game isn't right, and **Use the Library's Icon** takes the one it has in your library. |
 | **Report** | Optional: **Include a report of how it ran on this Mac**: your rating (0 to 5 stars), whether it crashed, a recorded session (measured frame rates, from **Record Performance…**) and notes. |
 | **Review & Submit** | Everything that will be sent, and **Where it goes**: your GitHub account, the repository and the pull request. **Submit Recipe** (or **Submit Update** for a recipe already submitted). |
 
@@ -27,12 +27,22 @@ The check proves the recipe installs and runs from a clean start, as it would fo
 
 1. Distiller makes a fresh test bottle, downloads the official installer (recording its checksum, or reading its publisher's signature), applies the recipe's settings, and starts the installer. Follow its steps.
 2. A small **panel** floats above everything from then on. Some installers finish; others start a launcher or the game. Either way, choose **The game's program** from what's running in the test bottle, or start one that's installed.
-3. Play until the game reaches its **login screen or menu**. Press **⌃⌥⌘S** (or click **Capture**) whenever it shows something worth sharing, during the install too. Screenshots the game saves with its own key are collected as well. Capturing needs **Screen Recording** permission for Distiller: **Open Privacy Settings** takes you there (System Settings ▸ Privacy & Security ▸ Screen & System Audio Recording).
+3. Play until the game reaches its **login screen or menu**. Press **⌃⌥⌘S** (or click **Capture**) whenever it shows something worth sharing, during the install too. If the game keeps ⌃⌥⌘S for itself, click **Capture in 5 s** and switch back to the game (while it counts down the button is **Cancel**), or run `distiller capture` in Terminal. Screenshots the game saves with its own key are collected as well, and unless you turn it off the panel captures the game's window every 45 seconds, used only if you capture none yourself. Capturing needs **Screen Recording** permission for Distiller: **Open Privacy Settings** takes you there (System Settings ▸ Privacy & Security ▸ Screen & System Audio Recording).
+
+   Playing full screen on one display? **Overlay** shrinks the panel to a small capture button that stays above the game. Drag it by its handle; hover over it (or click the arrow) for more: **5 s**, the latest capture, the count, **pin** to keep it open, and the full panel again. While it counts down, the capture button shows a stop square: click it to cancel. Clicking the overlay doesn't take the game out of focus, and it never appears in screenshots. While a capture panel is open, Distiller's Dock icon steps aside so the panels can show over full-screen games.
 4. Choose **It Works** or **It Doesn't Work** (or **Cancel**). Everything in the test bottle is stopped and the bottle is removed.
 
 The program you chose becomes the recipe's program to launch, and the game's icon is read from it.
 
 If a check is interrupted (for example, Distiller quit during it), the next launch offers to remove the leftover test bottle.
+
+## Games a launcher installs
+
+A Steam or Battle.net game is shared as a recipe that names its launcher's setup ([launcher stages](Concepts#launcher-stages)), and the setup goes in the same pull request when the catalogue doesn't have it yet; the maintainer reviews every new launcher setup, since many games will use it.
+
+Its community check can pass from the [install log](Concepts#install-log): when Distiller set the launcher up from its installer, the launcher installed the game, nothing else ran in that bottle, and you've played the game, **Use Install Log** passes it at once. The Community Check step shows what the log vouches for: the launcher, the game, and when you last played.
+
+Otherwise (a Steam folder copied from a Windows PC, or programs run in the bottle by hand), **Run Community Check…** checks it in a new bottle: Distiller sets the launcher up from its installer alone and asks it to install the game; sign in, let it download, start the game, capture screenshots and say whether it works, in the same panel as any check. Large games take a while to download.
 
 ## Signing in to GitHub
 

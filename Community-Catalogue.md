@@ -17,7 +17,7 @@ Click a game to open its page:
 - the game's details and links (publisher, developer, release year, genres, website);
 - each **recipe**, with its score (0 to 100) and players' average stars **for Macs like yours** (from reports on similar Macs, grouped by the report key shown under your Mac's summary in the sidebar), its settings (graphics layer, Windows version, winetricks components, tuning), the recipe file itself, and the reports behind the score: each with its score, stars, measured frame rate (or *not measured*) and whether it crashed. See [how scores work](Concepts#scores).
 
-Recipes are ranked by how they ran on Macs like yours, so the first one is usually the one to try.
+Recipes are ranked by how they ran on Macs like yours, so the first one is usually the one to try. A recipe for a game a launcher installs is headed with the launcher it runs in, such as *Steam · Sikarugir 10.0_8 + DXVK*; installing it goes through that Steam setup ([Launcher setups](Your-Library#steam-and-battlenet)).
 
 ## Installing
 

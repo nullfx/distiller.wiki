@@ -27,6 +27,19 @@ Its **ID** is the game's ID and a short code made from those, such as `guild-war
 
 Recipes with the same configuration but other settings (launch options, environment variables, registry) are **variants** of it: `guild-wars-2-3f9a1c07-2`, `-3`… They're published side by side, each with its own reports, and never replace each other. Only a variant's own authors can revise it.
 
+## Launcher stages
+
+From Distiller 1.3, a game that a launcher installs (Steam, Battle.net, or a launcher the game comes with) has recipes that name **stages** instead of a Wine setup of their own, like `uses:` in a GitHub workflow:
+
+- A **bottle stage** is one way of setting a launcher up: its official installer, Wine build, graphics layer and Windows settings, and how it installs and starts its games. Steam with Sikarugir and D3DMetal is one bottle stage; Steam with Wine Staging and DXVK is another. Each is a separate Steam, in a bottle of its own, shared by every game that uses it.
+- A **launch stage** is a launcher inside that bottle, such as the Larian Launcher that Steam starts before Baldur's Gate 3. A recipe can **skip** it when the game has arguments for that.
+
+A game's recipe adds only what applies to the game itself: its launch options, environment and its own program. Its configuration is its bottle stage's Wine, graphics and winetricks plus the stages it uses, so the same game under two Steam setups is two configurations. A stage's ID is a short code made from its whole content, so a changed stage is a new one.
+
+## Install log
+
+From 1.3, Distiller keeps a log for every bottle: what it installed from a recipe (and whether everything came from the publisher), what a launcher installed, and any program run in the bottle by hand. It's how Distiller knows a Steam game's setup can be shared without setting it up again ([Games a launcher installs](Sharing-Recipes#games-a-launcher-installs)). Bottles from before 1.3 that were installed from a recipe with a public installer are taken to be from their recipe.
+
 ## Bottle
 
 A **bottle** is a Wine prefix: a folder holding a small Windows installation (a `C:` drive, a registry, settings) for **one game**. Each game you add gets its own bottle, so one game's settings and runtimes don't affect another. New bottles are instant copy-on-write clones of a template (APFS clones), so they cost almost no disk space until they change.
