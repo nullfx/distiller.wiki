@@ -16,7 +16,7 @@ sudo ln -sfn /Applications/Distiller.app/Contents/Helpers/distiller /usr/local/b
 
 From a source checkout, use `swift run distiller …`. The app and the command line share the same library, bottles and settings, so a game installed in one appears in the other.
 
-`--help` works on every command; the [[command-line reference|Command-Line-Reference]] lists them all. Commands that act on a game take its **game ID**, from `distiller games`.
+`--help` works on every command; the [command-line reference](Command-Line-Reference) lists them all. Commands that act on a game take its **game ID**, from `distiller games`.
 
 Set `DISTILLER_HOME` to a folder to give the tool its own library and settings, away from your real ones (handy for experiments and scripts):
 

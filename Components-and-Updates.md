@@ -61,7 +61,7 @@ A game's Wine only ever moves **forward**: Wine updates a game's bottle when it 
 
 A game can **follow updates** (the default) or **stay on** a particular version of each component. Staying keeps a working game exactly as it is when Distiller updates, but it may miss fixes, or stop working with newer recipes.
 
-In the [[recipe workshop|Recipe-Workshop]], **Bottle ▸ Versions** has a choice for **Wine**, **Graphics layer** and **winetricks**: **Follow updates (*active version*)** or **Stay on *version***. Wine can only stay on the build the game uses now or a newer one of the same kind.
+In the [recipe workshop](Recipe-Workshop), **Bottle ▸ Versions** has a choice for **Wine**, **Graphics layer** and **winetricks**: **Follow updates (*active version*)** or **Stay on *version***. Wine can only stay on the build the game uses now or a newer one of the same kind.
 
 A version a game stays on is never removed, and Components shows **Kept for *Game*** next to it. If a version a game stays on goes missing, the game says so when it starts, and **Follow Updates** in its Versions settings lets it use the active one.
 

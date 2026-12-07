@@ -20,7 +20,7 @@ The **Setup Assistant** opens by itself when something Distiller needs is missin
 
 ### 1. Where to keep things
 
-First it asks where to keep **Wine builds** and **bottles**: in Distiller's support folder (`~/Library/Application Support/Distiller`), or somewhere with more room, such as an external drive. Locations must be APFS or Mac OS Extended, and not case-sensitive. Bottles and their templates are kept together, because a new bottle is an instant clone of a template, and clones only work within one drive. Choose **Use These Locations**; you can move them later (see [[Bottles and storage|Bottles-and-Storage]]).
+First it asks where to keep **Wine builds** and **bottles**: in Distiller's support folder (`~/Library/Application Support/Distiller`), or somewhere with more room, such as an external drive. Locations must be APFS or Mac OS Extended, and not case-sensitive. Bottles and their templates are kept together, because a new bottle is an instant clone of a template, and clones only work within one drive. Choose **Use These Locations**; you can move them later (see [Bottles and storage](Bottles-and-Storage)).
 
 ### 2. What Distiller needs
 
@@ -37,7 +37,7 @@ Then it checks for, and offers to install:
 
 **Install Everything Missing** installs everything that doesn't need your help, in order. Each item also has its own button. Most newer games need D3DMetal or DXMT; many older ones work with DXVK or WineD3D.
 
-From a terminal: `distiller setup` shows the status, and `distiller setup install --all` installs what's missing (see [[Command line|Command-Line]]).
+From a terminal: `distiller setup` shows the status, and `distiller setup install --all` installs what's missing (see [Command line](Command-Line)).
 
 ## Updating Distiller
 

@@ -1,6 +1,6 @@
 # Command-line reference
 
-Every command of `distiller`, generated from the tool's own help (`distiller help <command>`). For what the commands are for and how they fit together, see [[Using the command line|Command-Line]].
+Every command of `distiller`, generated from the tool's own help (`distiller help <command>`). For what the commands are for and how they fit together, see [Using the command line](Command-Line).
 
 Run the tool inside the app as `/Applications/Distiller.app/Contents/Helpers/distiller`, or `swift run distiller` from a checkout. `--help` works on every command, and `--version` prints the version. Set `DISTILLER_HOME` to a folder to keep experiments away from your real library and bottles.
 

@@ -12,7 +12,7 @@ A **recipe** is a short YAML file that describes how to install one game and run
 - **how it starts**: the program to launch, its arguments and environment variables (tuning options for the graphics layer, for example);
 - **adjustments for particular Macs** (**overlays**), such as capping the frame rate on Macs with less than 16 GB of memory.
 
-Recipes are data, not programs: they can't run commands on your Mac, and every path in them stays inside the game's bottle (see [[Safety and privacy|Safety-and-Privacy]]). A game can have several recipes, its configurations (below). Recipes from the community catalogue are ranked by how they ran on Macs like yours.
+Recipes are data, not programs: they can't run commands on your Mac, and every path in them stays inside the game's bottle (see [Safety and privacy](Safety-and-Privacy)). A game can have several recipes, its configurations (below). Recipes from the community catalogue are ranked by how they ran on Macs like yours.
 
 ## Configurations
 
@@ -56,7 +56,7 @@ A bottle is **not a sandbox**: Windows programs in it run with your permissions 
 | **Graphics layer** | Translates the game's Direct3D graphics for your Mac: **D3DMetal** (Apple's, Direct3D 10–12 on Metal for 64-bit games, imported from your own Game Porting Toolkit download), **DXMT** (Direct3D 10 and 11 on Metal, 32- and 64-bit), **DXVK for macOS** (Direct3D 10 and 11 on Vulkan through MoltenVK), or **WineD3D** (Wine's own, through OpenGL; the most compatible and usually the slowest). Direct3D 9 and older games always draw with WineD3D, whichever layer the recipe names; for them the Wine build makes the difference (CrossOver-based builds such as Sikarugir's often run them much more smoothly). |
 | **winetricks** | The tool that installs Windows runtime components (fonts, .NET Framework, Visual C++ runtimes, DirectX extras) into a bottle. |
 
-Each component has one **active** version, which new games use. A game can follow updates or stay on a version you choose. See [[Components and updates|Components-and-Updates]].
+Each component has one **active** version, which new games use. A game can follow updates or stay on a version you choose. See [Components and updates](Components-and-Updates).
 
 ## How a game is installed
 
@@ -72,7 +72,7 @@ The **community catalogue** is the shared collection of recipes and reports at [
 
 ## Community check
 
-Before a recipe is shared, the **community check** proves it works for other players: a fresh bottle, the publisher's official installer, the recipe's settings, and you confirming that the game reached its menu or login screen. See [[Sharing recipes|Sharing-Recipes]].
+Before a recipe is shared, the **community check** proves it works for other players: a fresh bottle, the publisher's official installer, the recipe's settings, and you confirming that the game reached its menu or login screen. See [Sharing recipes](Sharing-Recipes).
 
 ## Scores
 

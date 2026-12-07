@@ -1,6 +1,6 @@
 # Your library
 
-**My Library** lists every game you've added. Switch between **Icons** and **List** with the view picker in the toolbar. **Add Game** (the **+** in the toolbar) has **Create Recipe…** and **Add from Recipe File…**; to install a shared recipe, use the [[Community|Community-Catalogue]] tab.
+**My Library** lists every game you've added. Switch between **Icons** and **List** with the view picker in the toolbar. **Add Game** (the **+** in the toolbar) has **Create Recipe…** and **Add from Recipe File…**; to install a shared recipe, use the [Community](Community-Catalogue) tab.
 
 ## Playing
 
@@ -12,7 +12,7 @@ Each game has one main button:
 | **Stop** | The game is running. Stops everything running in its bottle (for a game started through Steam or Battle.net, just that game). |
 | **Open** | For Steam and Battle.net: starts the launcher. |
 | **Get *Wine build*** | The game's Wine build was removed, or it needs one you don't have: downloads and checks it, then the game is ready. |
-| **Finish Setup…** | The game isn't ready yet, for example its program to launch hasn't been chosen, or isn't in the bottle (an installer that was cancelled). It opens the [[recipe workshop|Recipe-Workshop]]. |
+| **Finish Setup…** | The game isn't ready yet, for example its program to launch hasn't been chosen, or isn't in the bottle (an installer that was cancelled). It opens the [recipe workshop](Recipe-Workshop). |
 
 A game whose files are on a drive that isn't connected shows why it can't start (for example, the drive's name) instead of a Play button; connect the drive and it's ready again.
 
@@ -39,8 +39,8 @@ Right-click (or Control-click) a game:
 | **Choose Icon…** | Uses an image you choose as the game's icon. |
 | **Create Shortcut App…** | Makes a Mac app with the game's icon that starts it without opening Distiller (see [Shortcut apps](#shortcut-apps)). |
 | **Use the Program's Icon** | Goes back to the icon read from the game's program. |
-| **Edit Recipe…** | Opens the [[recipe workshop|Recipe-Workshop]]: settings, the recipe file, the bottle, versions, restore points and rebuilding. |
-| **Submit to Community…** | Shares a recipe you made (needs a GitHub sign-in). See [[Sharing recipes|Sharing-Recipes]]. |
+| **Edit Recipe…** | Opens the [recipe workshop](Recipe-Workshop): settings, the recipe file, the bottle, versions, restore points and rebuilding. |
+| **Submit to Community…** | Shares a recipe you made (needs a GitHub sign-in). See [Sharing recipes](Sharing-Recipes). |
 | **Just for Me** | For recipes you made: keeps the recipe to yourself, so the library stops suggesting you share it. |
 | **Show Log** | Opens the latest launch log (Wine's output from the last time you played). |
 | **Show Bottle in Finder** | Opens the game's bottle folder. |

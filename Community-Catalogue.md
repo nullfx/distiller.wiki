@@ -27,4 +27,4 @@ Each install makes a new bottle, so you can install a second recipe for the same
 
 ## Contributing
 
-Recipes come from players. To add one for a game you got working, see [[Creating recipes|Creating-Recipes]] and [[Sharing recipes|Sharing-Recipes]]. Reporting how a recipe ran on your Mac ([Report How It Ran…](Your-Library#reporting-how-a-game-ran)) improves the scores for everyone with a Mac like yours.
+Recipes come from players. To add one for a game you got working, see [Creating recipes](Creating-Recipes) and [Sharing recipes](Sharing-Recipes). Reporting how a recipe ran on your Mac ([Report How It Ran…](Your-Library#reporting-how-a-game-ran)) improves the scores for everyone with a Mac like yours.

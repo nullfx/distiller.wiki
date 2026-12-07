@@ -12,7 +12,7 @@ When a game has no recipe yet, **File ▸ Create Recipe…** (⌘N, or **Add Gam
 
 ## Step 2: Name the game and recipe
 
-The **Game title**, its **Game ID** (a short name used in links, filled in for you), the **Publisher**, and an optional **Recipe name** (for example *High settings*). A game can have several recipes, its configurations. You don't name the recipe's ID: from Distiller 1.2.4 it's made from the recipe's setup (see [[Configurations|Concepts#configurations]]). **Notes for other players** are optional (for example, a setting to change in the game).
+The **Game title**, its **Game ID** (a short name used in links, filled in for you), the **Publisher**, and an optional **Recipe name** (for example *High settings*). A game can have several recipes, its configurations. You don't name the recipe's ID: from Distiller 1.2.4 it's made from the recipe's setup (see [Configurations](Concepts#configurations)). **Notes for other players** are optional (for example, a setting to change in the game).
 
 ## Step 3: Choose how it runs
 
@@ -26,7 +26,7 @@ You can change any of these; they're the same settings as in the [recipe worksho
 
 ## Step 4: Review and install
 
-Distiller makes the bottle, applies the settings and (for a folder or installer) sets the game up, in the [install window](Installing-Games#the-install-window). For an installer, you then choose the program it installed. The game opens in the [[recipe workshop|Recipe-Workshop]], where you can play it, adjust settings, and play again until it runs well.
+Distiller makes the bottle, applies the settings and (for a folder or installer) sets the game up, in the [install window](Installing-Games#the-install-window). For an installer, you then choose the program it installed. The game opens in the [recipe workshop](Recipe-Workshop), where you can play it, adjust settings, and play again until it runs well.
 
 ## Tips
 
@@ -37,7 +37,7 @@ Distiller makes the bottle, applies the settings and (for a folder or installer)
 
 ## When it works
 
-If others could use your recipe, share it: run the community check and submit it ([[Sharing recipes|Sharing-Recipes]]). If it's just for you, turn on **Just for Me** in the game's menu, and the library stops suggesting you share it.
+If others could use your recipe, share it: run the community check and submit it ([Sharing recipes](Sharing-Recipes)). If it's just for you, turn on **Just for Me** in the game's menu, and the library stops suggesting you share it.
 
 ## On the command line
 

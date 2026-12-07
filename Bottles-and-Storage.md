@@ -2,7 +2,7 @@
 
 ## Bottles
 
-Each game you add gets its own **bottle**: a folder with a small Windows installation (a `C:` drive, a registry and settings) for that game alone. One game's settings and runtimes don't affect another's. A bottle is **not a sandbox**, though: Windows programs in it run with your permissions (see [[Safety and privacy|Safety-and-Privacy]]).
+Each game you add gets its own **bottle**: a folder with a small Windows installation (a `C:` drive, a registry and settings) for that game alone. One game's settings and runtimes don't affect another's. A bottle is **not a sandbox**, though: Windows programs in it run with your permissions (see [Safety and privacy](Safety-and-Privacy)).
 
 New bottles are instant APFS clones of a **template** made once per Wine build, so they take almost no space until the game is installed into them.
 

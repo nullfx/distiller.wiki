@@ -8,33 +8,33 @@ Distiller installs and runs Windows games on Apple silicon Macs with [Wine](http
 
 ## Start here
 
-- [[Installing Distiller|Installing-Distiller]]: download, requirements, the first-run Setup Assistant.
-- [[Key ideas|Concepts]]: recipes, bottles, components, graphics layers, and how they fit together.
-- [[The app at a glance|The-App]]: the window, menus, shortcuts and Settings.
+- [Installing Distiller](Installing-Distiller): download, requirements, the first-run Setup Assistant.
+- [Key ideas](Concepts): recipes, bottles, components, graphics layers, and how they fit together.
+- [The app at a glance](The-App): the window, menus, shortcuts and Settings.
 
 ## Playing games
 
-- [[Your library|Your-Library]]: playing, stopping, Steam and Battle.net, [shortcut apps](Your-Library#shortcut-apps), recording performance, reports, trying other setups, removing games.
-- [[Installing games|Installing-Games]]: from the catalogue, a website link or a recipe file; the install window.
-- [[The community catalogue|Community-Catalogue]]: finding games and recipes that work on Macs like yours.
+- [Your library](Your-Library): playing, stopping, Steam and Battle.net, [shortcut apps](Your-Library#shortcut-apps), recording performance, reports, trying other setups, removing games.
+- [Installing games](Installing-Games): from the catalogue, a website link or a recipe file; the install window.
+- [The community catalogue](Community-Catalogue): finding games and recipes that work on Macs like yours.
 
 ## Making and sharing recipes
 
-- [[Creating recipes|Creating-Recipes]]: adding a game that has no recipe yet.
-- [[The recipe workshop|Recipe-Workshop]]: settings, the recipe file, and the game's bottle.
-- [[Sharing recipes|Sharing-Recipes]]: the community check, submitting, reports, and reviewing contributions.
+- [Creating recipes](Creating-Recipes): adding a game that has no recipe yet.
+- [The recipe workshop](Recipe-Workshop): settings, the recipe file, and the game's bottle.
+- [Sharing recipes](Sharing-Recipes): the community check, submitting, reports, and reviewing contributions.
 
 ## Keeping things working
 
-- [[Components and updates|Components-and-Updates]]: Wine builds and their families, graphics layers, winetricks; where they come from, updates, getting what your games need, per-game versions, restore points and rebuilds; updating Distiller itself.
-- [[Bottles and storage|Bottles-and-Storage]]: where everything lives, external drives, logs.
-- [[Troubleshooting|Troubleshooting]]: when a game won't start or install, the AI troubleshooting assistant, known issues.
-- [[Safety and privacy|Safety-and-Privacy]]
+- [Components and updates](Components-and-Updates): Wine builds and their families, graphics layers, winetricks; where they come from, updates, getting what your games need, per-game versions, restore points and rebuilds; updating Distiller itself.
+- [Bottles and storage](Bottles-and-Storage): where everything lives, external drives, logs.
+- [Troubleshooting](Troubleshooting): when a game won't start or install, the AI troubleshooting assistant, known issues.
+- [Safety and privacy](Safety-and-Privacy)
 
 ## Command line
 
-- [[Using the command line|Command-Line]]: everyday tasks from a terminal.
-- [[Command-line reference|Command-Line-Reference]]: every command and option.
+- [Using the command line](Command-Line): everyday tasks from a terminal.
+- [Command-line reference](Command-Line-Reference): every command and option.
 
 ## Links
 

@@ -4,10 +4,10 @@ There are four ways to add a game:
 
 | From | How |
 | --- | --- |
-| **The community catalogue** | The **Community** tab: open a game and choose **Install…** on a recipe. See [[The community catalogue|Community-Catalogue]]. |
+| **The community catalogue** | The **Community** tab: open a game and choose **Install…** on a recipe. See [The community catalogue](Community-Catalogue). |
 | **The website** | **Install in Distiller** on a game's page at [nullfx.github.io/distiller](https://nullfx.github.io/distiller/games/). |
 | **A recipe file** | **File ▸ Add Game from Recipe File…** (⌘O), or **Add Game ▸ Add from Recipe File…** in My Library, and choose a `.yaml` file. |
-| **A game with no recipe yet** | **File ▸ Create Recipe…** (⌘N). See [[Creating recipes|Creating-Recipes]]. |
+| **A game with no recipe yet** | **File ▸ Create Recipe…** (⌘N). See [Creating recipes](Creating-Recipes). |
 
 ## From the website
 
